@@ -6,4 +6,11 @@ Both are needed, but if you can only theoretically tackle problems then that's a
 
 Making sure your organization knows exactly what to do in case of incidents is vital to ensuring the integrity of operations.
 
-(who does what where and when)
+(who does what where and when!!!)
+
+Hand make procedures for individual organizations
+
+GENERAL ISSUES:
+- sensitivity of exposed info 
+- legal issues
+- magnitude of breach

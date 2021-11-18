@@ -16,3 +16,5 @@ GENERAL ISSUES:
 - magnitude of breach
 
 BASE POLICY OFF OF SEVERITY AND INCIDENT TYPE!
+
+Patience and level headedness: make sure not to just rollback servers and lose evidence. BE THOROUGH.

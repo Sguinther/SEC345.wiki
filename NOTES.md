@@ -14,3 +14,5 @@ GENERAL ISSUES:
 - sensitivity of exposed info 
 - legal issues
 - magnitude of breach
+
+BASE POLICY OFF OF SEVERITY AND INCIDENT TYPE!

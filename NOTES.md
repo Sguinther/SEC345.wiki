@@ -1,0 +1,9 @@
+Policy vs. Procedure
+
+What is more important, policy or procedures?
+
+Both are needed, but if you can only theoretically tackle problems then that's a big problem. 
+
+Making sure your organization knows exactly what to do in case of incidents is vital to ensuring the integrity of operations.
+
+(who does what where and when)
